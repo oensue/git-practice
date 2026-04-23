@@ -1,1 +1,2 @@
-print("Hello, Git!")
+name = input("enter your name :")
+print(f"welcome {name} to Git")
